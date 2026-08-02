@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>دعوة زفاف محمد & إيمان</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Cairo',sans-serif;
+}
+
+body{
+background:linear-gradient(180deg,#dff2ff,#f6f6f6);
+overflow-x:hidden;
+}
+
+.screen{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(180deg,#dff2ff,#ffffff);
+z-index:999;
+}
+
+.box{
+background:#fff;
+width:90%;
+max-width:350px;
+padding:40px;
+border-radius:25px;
+text-align:center;
+box-shadow:0 15px 35px rgba(0,0,0,.15);
+}
+
+.box h3{
+color:#8aa7c7;
+margin-bottom:10px;
+}
+
+.box h1{
+color:#6887a8;
+font-size:40px;
+margin-bottom:25px;
+}
+
+button{
+background:#bfe5ff;
+border:none;
+padding:15px 35px;
+border-radius:40px;
+font-size:18px;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+background:#9fd8ff;
+transform:scale(1.05);
+}
+
+.main{
+display:none;
+padding:40px 20px;
+text-align:center;
+}
+
+.main h1{
+font-size:45px;
+color:#6887a8;
+margin-bottom:15px;
+}
+
+.main p{
+font-size:20px;
+color:#666;
+line-height:2;
+}
+.main{
+
+display:none;
+padding:50px 20px;
+text-align:center;
+animation:fade 1.2s;
+
+}
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+transform:translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
+
+.section{
+
+background:white;
+margin:25px auto;
+max-width:380px;
+padding:25px;
+border-radius:25px;
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+.title{
+
+font-size:28px;
+color:#6887a8;
+margin-bottom:15px;
+
+}
+
+.info{
+
+font-size:20px;
+line-height:2;
+color:#666;
+
+}
+
+.heart{
+
+font-size:35px;
+animation:beat 1s infinite;
+
+}
+
+@keyframes beat{
+
+0%{transform:scale(1);}
+50%{transform:scale(1.2);}
+100%{transform:scale(1);}
+
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="screen">
+
+<div class="box">
+
+<h3>Wedding Invitation</h3>
+
+<h1>محمد ❤ إيمان</h1>
+
+<button onclick="openCard()">
+
+افتح الدعوة
+
+</button>
+
+</div>
+
+</div>
+
+<div class="main" id="main">
+
+<h1>محمد ❤ إيمان</h1>
+
+<p>
+
+يسعدنا دعوتكم لحضور حفل زفافنا
+
+</p>
+
+<p>
+
+📅 26 أغسطس 2026
+
+</p>
+
+<p>
+
+📍 قاعة توليب - أبو حمص
+
+</p>
+<div class="section">
+
+<div class="heart">🤍</div>
+
+<div class="title">
+تفاصيل الحفل
+</div>
+
+<div class="info">
+
+🤵 العريس: محمد
+
+<br><br>
+
+👰 العروسة: إيمان
+
+<br><br>
+
+📅 26 أغسطس 2026
+
+<br><br>
+
+📍 قاعة توليب - أبو حمص
+
+</div>
+
+</div>
+<script>
+
+function openCard(){
+
+document.querySelector(".screen").style.display="none";
+
+document.getElementById("main").style.display="block";
+
+}
+</script>
+
+</body>
+</html>
